@@ -1,0 +1,567 @@
+{
+  "name": "Luxembourg",
+  "slug": "luxembourg",
+  "iso2": "LU",
+  "accent": "#00A1DE",
+  "capital": "Luxembourg City",
+  "officialName": "Grand Duchy of Luxembourg",
+  "tagline": "Kirchberg desks for the CNS, the ADEM, and the tax administration",
+  "population": "≈670,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Luxembourgish",
+    "French",
+    "German"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "CNS reimbursement steps written for Health and Social Security",
+    "ADEM and tax administration kept as separate desks",
+    "Canton and commune routing for Luxembourg City, Esch, and Diekirch"
+  ],
+  "priorityServices": [
+    "health-social-security",
+    "education-children-youth",
+    "finance",
+    "labour",
+    "home-affairs",
+    "mobility-public-works"
+  ],
+  "nationalFocus": "Sending CNS reimbursements, school places, and tax files to the Luxembourg ministry that owns them.",
+  "geo": {
+    "levels": [
+      "Canton",
+      "Commune",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Luxembourg",
+        "districts": [
+          {
+            "name": "Luxembourg City",
+            "areas": [
+              "Gare",
+              "Kirchberg",
+              "Limpertsberg"
+            ]
+          },
+          {
+            "name": "Strassen",
+            "areas": [
+              "Strassen",
+              "Bertrange border",
+              "Reckenthal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Esch-sur-Alzette",
+        "districts": [
+          {
+            "name": "Esch-sur-Alzette",
+            "areas": [
+              "Brill",
+              "Uecht",
+              "Lallange"
+            ]
+          },
+          {
+            "name": "Differdange",
+            "areas": [
+              "Differdange",
+              "Oberkorn",
+              "Niederkorn"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diekirch",
+        "districts": [
+          {
+            "name": "Diekirch",
+            "areas": [
+              "Diekirch",
+              "Ingeldorf",
+              "Gilsdorf"
+            ]
+          },
+          {
+            "name": "Ettelbruck",
+            "areas": [
+              "Ettelbruck",
+              "Warken",
+              "Grentzingen"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mersch",
+        "districts": [
+          {
+            "name": "Mersch",
+            "areas": [
+              "Mersch",
+              "Beringen",
+              "Reckange"
+            ]
+          },
+          {
+            "name": "Lintgen",
+            "areas": [
+              "Lintgen",
+              "Gosseldange",
+              "Prettingen"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grevenmacher",
+        "districts": [
+          {
+            "name": "Grevenmacher",
+            "areas": [
+              "Grevenmacher",
+              "Potaschberg",
+              "Machtum"
+            ]
+          },
+          {
+            "name": "Echternach",
+            "areas": [
+              "Echternach",
+              "Lauterborn",
+              "Bech"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Clervaux",
+        "districts": [
+          {
+            "name": "Clervaux",
+            "areas": [
+              "Clervaux",
+              "Mecher",
+              "Reuler"
+            ]
+          },
+          {
+            "name": "Wiltz",
+            "areas": [
+              "Wiltz",
+              "Weidingen",
+              "Erpeldange"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Grand Duke is head of state. The prime minister leads the Council of Government, which is responsible to the Chamber of Deputies.",
+  "executive": "Grand Duke Guillaume V is head of state. Prime Minister Luc Frieden leads the Council of Government. Verified 2 December 2026.",
+  "repoDescription": "Luxembourg citizen desk for Prime Minister Luc Frieden's government, the Caisse Nationale de Santé, and the tax administration.",
+  "sources": [
+    "https://gouvernement.lu/",
+    "https://en.wikipedia.org/wiki/Frieden_government"
+  ],
+  "ministries": [
+    {
+      "slug": "health-social-security",
+      "name": "Ministry of Health and Social Security",
+      "icon": "Stethoscope",
+      "description": "Health and Social Security oversees the Caisse Nationale de Santé, which reimburses doctors, hospitals, and medicines.",
+      "services": [
+        {
+          "name": "CNS affiliation",
+          "description": "A resident checks affiliation to the Caisse Nationale de Santé Residents of Luxembourg file this with Ministry of Health and Social Security."
+        },
+        {
+          "name": "Reimbursement claim",
+          "description": "A patient sends a paid invoice for CNS reimbursement Residents of Luxembourg file this with Ministry of Health and Social Security."
+        },
+        {
+          "name": "Médecin référent declaration",
+          "description": "A resident declares a referring doctor Residents of Luxembourg file this with Ministry of Health and Social Security."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts CNS affiliation when the applicant lives outside the main city",
+        "A Reimbursement claim file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Médecin référent declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the CNS affiliation packet, matching the civil identity record.",
+        "Scan Reimbursement claim supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "CNS affiliation",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks affiliation to the Caisse Nationale de Santé Residents of Luxembourg file this with Ministry of Health and Social Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the CNS affiliation form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge CNS affiliation at Ministry of Health and Social Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-children-youth",
+      "name": "Ministry of Education, Children and Youth",
+      "icon": "GraduationCap",
+      "description": "Education, Children and Youth runs fundamental and secondary public schools Residents of Luxembourg use Ministry of Education, Children and Youth for this work.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a fundamental or secondary school Residents of Luxembourg file this with Ministry of Education, Children and Youth."
+        },
+        {
+          "name": "Certificate of studies",
+          "description": "A pupil requests a certificate of studies Residents of Luxembourg file this with Ministry of Education, Children and Youth."
+        },
+        {
+          "name": "Childcare service voucher",
+          "description": "A family asks about the childcare service voucher Residents of Luxembourg file this with Ministry of Education, Children and Youth."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts School place when the applicant lives outside the main city",
+        "A Certificate of studies file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Childcare service voucher after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan Certificate of studies supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a fundamental or secondary school Residents of Luxembourg file this with Ministry of Education, Children and Youth."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education, Children and Youth and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance supervises the Administration des contributions directes.",
+      "services": [
+        {
+          "name": "Income tax return filing",
+          "description": "A resident files the income-tax return with the direct-tax administration Residents of Luxembourg file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax card",
+          "description": "An employee asks for the tax card an employer withholds against Residents of Luxembourg file this with Ministry of Finance."
+        },
+        {
+          "name": "Advance tax payment",
+          "description": "A self-employed person checks advance tax payments Residents of Luxembourg file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts Income tax return filing when the applicant lives outside the main city",
+        "A Tax card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Advance tax payment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Income tax return filing packet, matching the civil identity record.",
+        "Scan Tax card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Income tax return filing",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident files the income-tax return with the direct-tax administration Residents of Luxembourg file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Income tax return filing form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Income tax return filing at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour",
+      "icon": "HandHeart",
+      "description": "The Ministry of Labour works with ADEM, the public employment service Residents of Luxembourg use Ministry of Labour for this work.",
+      "services": [
+        {
+          "name": "ADEM registration",
+          "description": "A job seeker registers with ADEM Residents of Luxembourg file this with Ministry of Labour."
+        },
+        {
+          "name": "Unemployment benefit",
+          "description": "A registered person claims unemployment benefit Residents of Luxembourg file this with Ministry of Labour."
+        },
+        {
+          "name": "Work permit for a third-country hire",
+          "description": "An employer asks which work-permit step ADEM requires Residents of Luxembourg file this with Ministry of Labour."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts ADEM registration when the applicant lives outside the main city",
+        "A Unemployment benefit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Work permit for a third-country hire after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the ADEM registration packet, matching the civil identity record.",
+        "Scan Unemployment benefit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "ADEM registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A job seeker registers with ADEM Residents of Luxembourg file this with Ministry of Labour."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the ADEM registration form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge ADEM registration at Ministry of Labour and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry of Home Affairs",
+      "icon": "Landmark",
+      "description": "Home Affairs supervises communes, which keep civil status and issue many local certificates.",
+      "services": [
+        {
+          "name": "Civil status certificate",
+          "description": "A person requests a birth, marriage, or residence certificate from the commune Residents of Luxembourg file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Identity card",
+          "description": "Residents apply for the identity card Residents of Luxembourg file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Communal registration",
+          "description": "A newcomer registers at the commune of residence Residents of Luxembourg file this with Ministry of Home Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts Civil status certificate when the applicant lives outside the main city",
+        "A Identity card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Communal registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil status certificate packet, matching the civil identity record.",
+        "Scan Identity card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil status certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a birth, marriage, or residence certificate from the commune Residents of Luxembourg file this with Ministry of Home Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil status certificate form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil status certificate at Ministry of Home Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mobility-public-works",
+      "name": "Ministry of Mobility and Public Works",
+      "icon": "Bus",
+      "description": "Mobility and Public Works covers the driving-licence and vehicle administration and national roads.",
+      "services": [
+        {
+          "name": "Driving licence exchange",
+          "description": "A driver asks how a foreign licence is exchanged Residents of Luxembourg file this with Ministry of Mobility and Public Works."
+        },
+        {
+          "name": "Vehicle registration certificate",
+          "description": "An owner requests the vehicle registration certificate Residents of Luxembourg file this with Ministry of Mobility and Public Works."
+        },
+        {
+          "name": "Road works notice",
+          "description": "A commune reads a national-road works notice Residents of Luxembourg file this with Ministry of Mobility and Public Works."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts Driving licence exchange when the applicant lives outside the main city",
+        "A Vehicle registration certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road works notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence exchange packet, matching the civil identity record.",
+        "Scan Vehicle registration certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence exchange",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A driver asks how a foreign licence is exchanged Residents of Luxembourg file this with Ministry of Mobility and Public Works."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence exchange form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence exchange at Ministry of Mobility and Public Works and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-viticulture",
+      "name": "Ministry of Agriculture, Food and Viticulture",
+      "icon": "Wheat",
+      "description": "Agriculture, Food and Viticulture runs farm payments and wine-sector rules in the Moselle.",
+      "services": [
+        {
+          "name": "Farm payment application",
+          "description": "A farm applies for an agricultural payment Residents of Luxembourg file this with Ministry of Agriculture, Food and Viticulture."
+        },
+        {
+          "name": "Wine-grower file",
+          "description": "A grower updates the wine-grower file Residents of Luxembourg file this with Ministry of Agriculture, Food and Viticulture."
+        },
+        {
+          "name": "Food-business approval",
+          "description": "A producer asks which food approval is required Residents of Luxembourg file this with Ministry of Agriculture, Food and Viticulture."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts Farm payment application when the applicant lives outside the main city",
+        "A Wine-grower file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Food-business approval after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farm payment application packet, matching the civil identity record.",
+        "Scan Wine-grower file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farm payment application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farm applies for an agricultural payment Residents of Luxembourg file this with Ministry of Agriculture, Food and Viticulture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farm payment application form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farm payment application at Ministry of Agriculture, Food and Viticulture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing and Spatial Planning",
+      "icon": "Home",
+      "description": "Housing and Spatial Planning runs housing aid and spatial plans with the communes.",
+      "services": [
+        {
+          "name": "Individual housing aid",
+          "description": "A household applies for individual housing aid Residents of Luxembourg file this with Ministry of Housing and Spatial Planning."
+        },
+        {
+          "name": "Social rental query",
+          "description": "A tenant asks about a social rental Residents of Luxembourg file this with Ministry of Housing and Spatial Planning."
+        },
+        {
+          "name": "PAG zoning question",
+          "description": "An owner asks how the communal PAG zones a plot Residents of Luxembourg file this with Ministry of Housing and Spatial Planning."
+        }
+      ],
+      "commonIssues": [
+        "In Luxembourg, which counter accepts Individual housing aid when the applicant lives outside the main city",
+        "A Social rental query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on PAG zoning question after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Individual housing aid packet, matching the civil identity record.",
+        "Scan Social rental query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Individual housing aid",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for individual housing aid Residents of Luxembourg file this with Ministry of Housing and Spatial Planning."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Individual housing aid form must match the identity document Luxembourg already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Individual housing aid at Ministry of Housing and Spatial Planning and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
